@@ -1,0 +1,30 @@
+@inherits LayoutComponentBase
+
+<div class="pagina">
+    <header class="topo">
+        <a class="marca" href="/">Cadência</a>
+        <nav aria-label="Navegação principal">
+            <AuthorizeView>
+                <Authorized>
+                    <span class="usuario">@context.User.Identity?.Name</span>
+                    <form method="post" action="/conta/sair">
+                        <AntiforgeryToken />
+                        <button type="submit" class="botao botao-discreto">Sair</button>
+                    </form>
+                </Authorized>
+                <NotAuthorized>
+                    <a href="/entrar">Entrar</a>
+                    <a class="botao" href="/cadastrar">Criar conta</a>
+                </NotAuthorized>
+            </AuthorizeView>
+        </nav>
+    </header>
+
+    <main>
+        @Body
+    </main>
+
+    <footer>
+        <p>Cadência — projetos e tarefas recorrentes, no seu ritmo.</p>
+    </footer>
+</div>

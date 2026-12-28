@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>Cadencia.Web</RootNamespace>
+    <AssemblyName>Cadencia.Web</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cadencia.Application\Cadencia.Application.csproj" />
+    <ProjectReference Include="..\Cadencia.Domain\Cadencia.Domain.csproj" />
+    <ProjectReference Include="..\Cadencia.Infrastructure\Cadencia.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

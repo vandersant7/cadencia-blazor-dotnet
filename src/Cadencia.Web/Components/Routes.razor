@@ -1,0 +1,17 @@
+<Router AppAssembly="typeof(Program).Assembly">
+    <Found Context="routeData">
+        <AuthorizeRouteView RouteData="routeData" DefaultLayout="typeof(MainLayout)">
+            <NotAuthorized>
+                <p>Você precisa entrar para ver esta página. <a href="/entrar">Entrar</a></p>
+            </NotAuthorized>
+        </AuthorizeRouteView>
+        <FocusOnNavigate RouteData="routeData" Selector="h1" />
+    </Found>
+    <NotFound>
+        <PageTitle>Página não encontrada — Cadência</PageTitle>
+        <LayoutView Layout="typeof(MainLayout)">
+            <h1>Página não encontrada</h1>
+            <p>O endereço acessado não existe. <a href="/">Voltar ao início</a></p>
+        </LayoutView>
+    </NotFound>
+</Router>

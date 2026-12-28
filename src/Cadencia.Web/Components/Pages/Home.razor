@@ -1,0 +1,43 @@
+@page "/"
+
+<PageTitle>Cadência — projetos e tarefas recorrentes</PageTitle>
+
+<section class="hero">
+    <h1>Não é mais um organizador de tarefas.</h1>
+    <p>
+        O Cadência é um produto pessoal de projetos e tarefas recorrentes:
+        concluir uma ocorrência gera a próxima na data certa — diária, semanal
+        nos dias escolhidos ou mensal, mesmo quando o mês é curto — com
+        histórico preservado e conta própria, isolada por usuário.
+    </p>
+
+    <AuthorizeView>
+        <Authorized>
+            <p class="aviso">
+                Você está conectado. A fundação está pronta (conta, segurança e
+                banco); projetos, Kanban e o motor de recorrência entram nas
+                próximas etapas.
+            </p>
+        </Authorized>
+        <NotAuthorized>
+            <p>
+                <a class="botao" href="/cadastrar">Criar conta</a>
+                <a href="/entrar">Já tenho conta</a>
+            </p>
+        </NotAuthorized>
+    </AuthorizeView>
+</section>
+
+<section>
+    <h2>O que está sendo construído</h2>
+    <ul>
+        <li><strong>Recorrência de verdade</strong> — regra de datas pura e testada nos casos de borda.</li>
+        <li><strong>Kanban</strong> com ordem manual persistida e alternativa por teclado.</li>
+        <li><strong>Visão Hoje</strong> no seu fuso: atrasadas, de hoje e próximos 7 dias.</li>
+        <li><strong>Isolamento por usuário</strong> provado em teste, não só escondido na tela.</li>
+    </ul>
+    <p class="aviso">
+        Projeto em construção, etapa por etapa. Nenhum número nesta página é
+        dado de exemplo fingindo ser real.
+    </p>
+</section>
