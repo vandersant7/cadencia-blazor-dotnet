@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Cadencia.Application/Cadencia.Application.csproj" />
+    <Project Path="src/Cadencia.Domain/Cadencia.Domain.csproj" />
+    <Project Path="src/Cadencia.Infrastructure/Cadencia.Infrastructure.csproj" />
+    <Project Path="src/Cadencia.Web/Cadencia.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Cadencia.Tests/Cadencia.Tests.csproj" />
+  </Folder>
+</Solution>
